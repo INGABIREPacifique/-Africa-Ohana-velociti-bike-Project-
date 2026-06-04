@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quota_Attainment_Pct__c</fullName>
+    <label>Quota Attainment %</label>
+    <type>Percent</type>
+    <description>Percentage of the monthly quota achieved for this opportunity.</description>
+    <precision>5</precision>
+    <scale>2</scale>
+    <formula>IF(Monthly_Quota__c > 0, (Amount / Monthly_Quota__c) * 100, 0)</formula>
+</CustomField>
