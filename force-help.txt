@@ -1,0 +1,12 @@
+ »   Warning: @salesforce/cli update available from [92m2.121.7[39m to [92m2.137.7[39m.
+Legacy commands for backward compatibility.
+
+USAGE
+  $ sf force COMMAND
+
+TOPICS
+  force data       Manage records in your org using Bulk API V1.
+  force lightning  creates a Lightning web component test file with boilerplate
+                   code inside a __tests__ directory.
+  force user       Perform user-related admin tasks.
+

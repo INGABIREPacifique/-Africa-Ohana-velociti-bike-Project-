@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>Automatically assigns SLA Date based on Case Type when a new case is created. Warranty=5 days, Complaint=3 days, Repair=7 days, General Inquiry=2 days, Everything Else=1 day.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>Warranty</name>
+        <dataType>Date</dataType>
+        <expression>TODAY() + 5</expression>
+    </formulas>
+    <formulas>
+        <name>Complaints</name>
+        <dataType>Date</dataType>
+        <expression>TODAY() + 3</expression>
+    </formulas>
+    <formulas>
+        <name>RepairMaintenance</name>
+        <dataType>Date</dataType>
+        <expression>TODAY() + 7</expression>
+    </formulas>
+    <formulas>
+        <name>GeneralInquiry</name>
+        <dataType>Date</dataType>
+        <expression>TODAY() + 2</expression>
+    </formulas>
+    <formulas>
+        <name>EverythingElse</name>
+        <dataType>Date</dataType>
+        <expression>TODAY() + 1</expression>
+    </formulas>
+    <assignments>
+        <name>Assign_Warranty</name>
+        <label>Warranty Outcome</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.SLA_Date__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Warranty</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Assign_Complaints</name>
+        <label>Complaints</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.SLA_Date__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Complaints</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Assign_Repair</name>
+        <label>Repair Maintenance</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.SLA_Date__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>RepairMaintenance</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Assign_GeneralInquiry</name>
+        <label>General Inquiry</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.SLA_Date__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>GeneralInquiry</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Assign_EverythingElse</name>
+        <label>Everything Else</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.SLA_Date__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>EverythingElse</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <name>SLA_Decision</name>
+        <label>SLA Decision</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Assign_EverythingElse</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Everything Else</defaultConnectorLabel>
+        <rules>
+            <name>Warranty_Claim</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Warranty Claim</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Warranty</targetReference>
+            </connector>
+            <label>Warranty Claim</label>
+        </rules>
+        <rules>
+            <name>Complaint</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Complaint</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Complaints</targetReference>
+            </connector>
+            <label>Complaint</label>
+        </rules>
+        <rules>
+            <name>Repair_Maintenance</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Repair / Maintenance</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Repair</targetReference>
+            </connector>
+            <label>Repair / Maintenance</label>
+        </rules>
+        <rules>
+            <name>General_Inquiry</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Type</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>General Inquiry</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_GeneralInquiry</targetReference>
+            </connector>
+            <label>General Inquiry</label>
+        </rules>
+    </decisions>
+    <interviewLabel>Case SLA Date Assignment {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Case SLA Date Assignment</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>SLA_Decision</targetReference>
+        </connector>
+        <object>Case</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

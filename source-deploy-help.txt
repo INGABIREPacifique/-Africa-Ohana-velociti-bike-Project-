@@ -1,0 +1,2 @@
+ »   Warning: @salesforce/cli update available from [92m2.121.7[39m to [92m2.137.7[39m.
+ »   Error: Command force:source:deploy not found.

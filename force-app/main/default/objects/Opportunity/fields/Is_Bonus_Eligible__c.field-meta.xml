@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Is_Bonus_Eligible__c</fullName>
-    <label>Bonus Eligible</label>
-    <type>Checkbox</type>
-    <description>Indicates whether the opportunity qualifies for bonus commission.</description>
     <defaultValue>false</defaultValue>
+    <description>Indicates whether the opportunity qualifies for bonus commission.</description>
+    <label>Bonus Eligible</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
 </CustomField>

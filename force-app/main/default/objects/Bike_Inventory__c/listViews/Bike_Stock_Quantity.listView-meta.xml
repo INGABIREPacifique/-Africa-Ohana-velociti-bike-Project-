@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bike_Stock_Quantity</fullName>
+    <columns>NAME</columns>
+    <columns>Bike_Type__c</columns>
+    <columns>Brand__c</columns>
+    <columns>Serial_Number__c</columns>
+    <columns>Price__c</columns>
+    <columns>Availability_Status__c</columns>
+    <columns>Stock_Quantity__c</columns>
+    <filterScope>Mine</filterScope>
+    <label>Bike Stock Quantity Remain</label>
+</ListView>

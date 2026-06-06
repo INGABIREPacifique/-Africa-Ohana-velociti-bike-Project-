@@ -1,0 +1,19 @@
+ »   Warning: @salesforce/cli update available from [92m2.121.7[39m to [92m2.137.7[39m.
+Work with projects, such as deploy and retrieve metadata.
+
+USAGE
+  $ sf project COMMAND
+
+TOPICS
+  project convert   Commands to change the format of your project source files.
+  project delete    Commands to delete metadata from a Salesforce org.
+  project deploy    Commands to deploy metadata to a Salesforce org.
+  project generate  Commands to create file artifacts, such as a project or
+                    manifest file.
+  project list      Commands to list metadata in a Salesforce project.
+  project reset     Commands to reset the source tracking state.
+  project retrieve  Commands to retrieve metadata from a Salesforce org
+
+COMMANDS
+  project generate  Generate a Salesforce DX project.
+

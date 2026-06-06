@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bike_Type__c</fullName>
+    <label>Bike Type</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Mountain Bike</fullName>
+                <default>false</default>
+                <label>Mountain Bike</label>
+            </value>
+            <value>
+                <fullName>Road Bike</fullName>
+                <default>false</default>
+                <label>Road Bike</label>
+            </value>
+            <value>
+                <fullName>Electric Bike</fullName>
+                <default>false</default>
+                <label>Electric Bike</label>
+            </value>
+            <value>
+                <fullName>Hybrid Bike</fullName>
+                <default>false</default>
+                <label>Hybrid Bike</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

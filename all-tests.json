@@ -1,0 +1,505 @@
+ »   Warning: @salesforce/cli update available from [92m2.121.7[39m to [92m2.137.7[39m.
+{
+  "result": {
+    "summary": {
+      "failRate": "0%",
+      "failing": 0,
+      "hostname": "https://orgfarm-8459cf11ae-dev-ed.develop.my.salesforce.com",
+      "orgId": "00Dg5000009tPJxEAM",
+      "outcome": "Passed",
+      "passRate": "100%",
+      "passing": 30,
+      "skipped": 0,
+      "testRunId": "707g500000Rinl8",
+      "testStartTime": "2026-06-04T18:48:20.000Z",
+      "testsRan": 30,
+      "userId": "005g5000006Xo2bAAC",
+      "username": "pacifiqueingabire222.30001e5a4baf@agentforce.com",
+      "commandTime": "944 ms",
+      "testExecutionTime": "5868 ms",
+      "testTotalTime": "5868 ms"
+    },
+    "tests": [
+      {
+        "Id": "07Mg50000035HZoEAM",
+        "QueueItemId": "709g5000005Tza1AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "LightningLoginFormControllerInstantiation",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhhAAE",
+          "Name": "LightningLoginFormControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 31,
+        "FullName": "LightningLoginFormControllerTest.LightningLoginFormControllerInstantiation"
+      },
+      {
+        "Id": "07Mg50000035HZpEAM",
+        "QueueItemId": "709g5000005Tza1AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testAuthConfig",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhhAAE",
+          "Name": "LightningLoginFormControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 16,
+        "FullName": "LightningLoginFormControllerTest.testAuthConfig"
+      },
+      {
+        "Id": "07Mg50000035HZqEAM",
+        "QueueItemId": "709g5000005Tza1AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testGetSelfRegistrationURL",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhhAAE",
+          "Name": "LightningLoginFormControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 7,
+        "FullName": "LightningLoginFormControllerTest.testGetSelfRegistrationURL"
+      },
+      {
+        "Id": "07Mg50000035HZrEAM",
+        "QueueItemId": "709g5000005Tza1AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testIsSelfRegistrationEnabled",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhhAAE",
+          "Name": "LightningLoginFormControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 8,
+        "FullName": "LightningLoginFormControllerTest.testIsSelfRegistrationEnabled"
+      },
+      {
+        "Id": "07Mg50000035HZsEAM",
+        "QueueItemId": "709g5000005Tza1AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testIsUsernamePasswordEnabled",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhhAAE",
+          "Name": "LightningLoginFormControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 28,
+        "FullName": "LightningLoginFormControllerTest.testIsUsernamePasswordEnabled"
+      },
+      {
+        "Id": "07Mg50000035JjREAU",
+        "QueueItemId": "709g5000005Tza8AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testCommunitiesSelfRegController",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0TAAS",
+          "Name": "CommunitiesSelfRegControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 42,
+        "FullName": "CommunitiesSelfRegControllerTest.testCommunitiesSelfRegController"
+      },
+      {
+        "Id": "07Mg50000035Jl3EAE",
+        "QueueItemId": "709g5000005TzZwAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testForgotPasswordController",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0LAAS",
+          "Name": "ForgotPasswordControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 53,
+        "FullName": "ForgotPasswordControllerTest.testForgotPasswordController"
+      },
+      {
+        "Id": "07Mg50000035JmfEAE",
+        "QueueItemId": "709g5000005TzZyAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testRegistration",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0HAAS",
+          "Name": "SiteRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 48,
+        "FullName": "SiteRegisterControllerTest.testRegistration"
+      },
+      {
+        "Id": "07Mg50000035JoHEAU",
+        "QueueItemId": "709g5000005Tza6AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testClosedWonOpportunityCreatesCommission",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg50000086XnuAAE",
+          "Name": "CommissionHelperTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 1091,
+        "FullName": "CommissionHelperTest.testClosedWonOpportunityCreatesCommission"
+      },
+      {
+        "Id": "07Mg50000035JptEAE",
+        "QueueItemId": "709g5000005TzZvAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testChangePasswordController",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0JAAS",
+          "Name": "ChangePasswordControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 33,
+        "FullName": "ChangePasswordControllerTest.testChangePasswordController"
+      },
+      {
+        "Id": "07Mg50000035JrVEAU",
+        "QueueItemId": "709g5000005TzZuAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testCommunitiesLoginController",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0PAAS",
+          "Name": "CommunitiesLoginControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 22,
+        "FullName": "CommunitiesLoginControllerTest.testCommunitiesLoginController"
+      },
+      {
+        "Id": "07Mg50000035Jt7EAE",
+        "QueueItemId": "709g5000005Tza2AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testGetOrgId",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000006Zo9rAAC",
+          "Name": "DeveloperEditionUtilsTest",
+          "NamespacePrefix": "devedapp"
+        },
+        "RunTime": 55,
+        "FullName": "devedapp.DeveloperEditionUtilsTest.testGetOrgId"
+      },
+      {
+        "Id": "07Mg50000035JujEAE",
+        "QueueItemId": "709g5000005Tza4AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testCommunitiesSelfRegConfirmController",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0VAAS",
+          "Name": "CommunitiesSelfRegConfirmControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 28,
+        "FullName": "CommunitiesSelfRegConfirmControllerTest.testCommunitiesSelfRegConfirmController"
+      },
+      {
+        "Id": "07Mg50000035JwLEAU",
+        "QueueItemId": "709g5000005TzZxAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testSiteLoginController",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0FAAS",
+          "Name": "SiteLoginControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 39,
+        "FullName": "SiteLoginControllerTest.testSiteLoginController"
+      },
+      {
+        "Id": "07Mg50000035JxxEAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "LightningSelfRegisterControllerInstantiation",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 66,
+        "FullName": "LightningSelfRegisterControllerTest.LightningSelfRegisterControllerInstantiation"
+      },
+      {
+        "Id": "07Mg50000035JxyEAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testGetExtraFieldsInSelfRegistration",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 32,
+        "FullName": "LightningSelfRegisterControllerTest.testGetExtraFieldsInSelfRegistration"
+      },
+      {
+        "Id": "07Mg50000035JxzEAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testGetNonEmptyExtraFields",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 8,
+        "FullName": "LightningSelfRegisterControllerTest.testGetNonEmptyExtraFields"
+      },
+      {
+        "Id": "07Mg50000035Jy0EAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testGetNullExtraFields",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 8,
+        "FullName": "LightningSelfRegisterControllerTest.testGetNullExtraFields"
+      },
+      {
+        "Id": "07Mg50000035Jy1EAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testIsValidPassword",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 4,
+        "FullName": "LightningSelfRegisterControllerTest.testIsValidPassword"
+      },
+      {
+        "Id": "07Mg50000035Jy2EAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testSelfRegisterWithCreatedAccount",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 204,
+        "FullName": "LightningSelfRegisterControllerTest.testSelfRegisterWithCreatedAccount"
+      },
+      {
+        "Id": "07Mg50000035Jy3EAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testSelfRegisterWithProperCredentials",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 10,
+        "FullName": "LightningSelfRegisterControllerTest.testSelfRegisterWithProperCredentials"
+      },
+      {
+        "Id": "07Mg50000035Jy4EAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testSelfRegistration",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 8,
+        "FullName": "LightningSelfRegisterControllerTest.testSelfRegistration"
+      },
+      {
+        "Id": "07Mg50000035Jy5EAE",
+        "QueueItemId": "709g5000005TzZzAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testSiteAsContainerEnabled",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhjAAE",
+          "Name": "LightningSelfRegisterControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 45,
+        "FullName": "LightningSelfRegisterControllerTest.testSiteAsContainerEnabled"
+      },
+      {
+        "Id": "07Mg50000035JzZEAU",
+        "QueueItemId": "709g5000005TzZtAAK",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testSave",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0NAAS",
+          "Name": "MyProfilePageControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 352,
+        "FullName": "MyProfilePageControllerTest.testSave"
+      },
+      {
+        "Id": "07Mg50000035K1BEAU",
+        "QueueItemId": "709g5000005Tza7AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testCommunitiesLandingController",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0RAAS",
+          "Name": "CommunitiesLandingControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 56,
+        "FullName": "CommunitiesLandingControllerTest.testCommunitiesLandingController"
+      },
+      {
+        "Id": "07Mg50000035K2nEAE",
+        "QueueItemId": "709g5000005Tza5AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testMicrobatchSelfRegController",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007Gq0XAAS",
+          "Name": "MicrobatchSelfRegControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 45,
+        "FullName": "MicrobatchSelfRegControllerTest.testMicrobatchSelfRegController"
+      },
+      {
+        "Id": "07Mg50000035K4PEAU",
+        "QueueItemId": "709g5000005Tza3AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "LightningForgotPasswordControllerInstantiation",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhiAAE",
+          "Name": "LightningForgotPasswordControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 33,
+        "FullName": "LightningForgotPasswordControllerTest.LightningForgotPasswordControllerInstantiation"
+      },
+      {
+        "Id": "07Mg50000035K4QEAU",
+        "QueueItemId": "709g5000005Tza3AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testLightningForgotPasswordControllerInvalidUserName",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhiAAE",
+          "Name": "LightningForgotPasswordControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 5,
+        "FullName": "LightningForgotPasswordControllerTest.testLightningForgotPasswordControllerInvalidUserName"
+      },
+      {
+        "Id": "07Mg50000035K4REAU",
+        "QueueItemId": "709g5000005Tza3AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testLightningForgotPasswordControllerWithNullCheckEmailRef",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000007zJhiAAE",
+          "Name": "LightningForgotPasswordControllerTest",
+          "NamespacePrefix": null
+        },
+        "RunTime": 3,
+        "FullName": "LightningForgotPasswordControllerTest.testLightningForgotPasswordControllerWithNullCheckEmailRef"
+      },
+      {
+        "Id": "07Mg50000035K7dEAE",
+        "QueueItemId": "709g5000005Tza0AAC",
+        "StackTrace": null,
+        "Message": null,
+        "AsyncApexJobId": "707g500000Rinl8AAB",
+        "MethodName": "testPostInstallScript",
+        "Outcome": "Pass",
+        "ApexClass": {
+          "Id": "01pg5000006Zo9tAAC",
+          "Name": "PostInstallScriptTest",
+          "NamespacePrefix": "devedapp"
+        },
+        "RunTime": 3924,
+        "FullName": "devedapp.PostInstallScriptTest.testPostInstallScript"
+      }
+    ]
+  }
+}
